@@ -1,55 +1,25 @@
 :Author: merihgorur
-:Email:
+:Email: asizci4@gmail.com
 :Date: 22/06/2025
 :Revision: version#
 :License: Public Domain
 
-= Project: {Project}
+= Smart Bin System
 
-Describe your project
+== Step 1: Description
+Smart Bin  The purpose of this project is to create a smart bin access control system using an ESP32 microcontroller, which integrates an RFID reader (MFRC522), an ultrasonic distance sensor, a servo motor, LEDs, a push button, and Arduino IoT Cloud connectivity. The system is designed to allow access only to authorized users who present an RFID card and meet additional safety conditions, such as being at a safe distance from the gate and pressing a button to confirm entry. The servo motor acts as a gate that opens or closes based on these conditions, while LEDs visually indicate the system status (access granted, too close, or access denied). The integration with Arduino IoT Cloud enables remote control and monitoring through a cloud variable, enhancing the flexibility and security of the system.
 
-== Step 1: Installation
-Please describe the steps to install this project.
+== Step 2: Team Member and Details
 
-For example:
-
-1. Open this file
-2. Edit as you like
-3. Release to the World!
-
-== Step 2: Assemble the circuit
-
-Assemble the circuit following the diagram layout.png attached to the sketch
-
-== Step 3: Load the code
-
-Upload the code contained in this sketch on to your board
-
-=== Folder structure
-
-....
- sketch123                => Arduino sketch folder
-  ├── sketch123.ino       => main Arduino file
-  ├── schematics.png      => (optional) an image of the required schematics
-  ├── layout.png          => (optional) an image of the layout
-  └── ReadMe.adoc         => this file
-....
-
-=== License
-This project is released under a {License} License.
-
-=== Contributing
-To contribute to this project please contact: 
-
-=== BOM
-Add the bill of the materials you need for this project.
-
-|===
-| ID | Part name      | Part number | Quantity
-| R1 | 10k Resistor   | 1234-abcd   | 10       
-| L1 | Red LED        | 2345-asdf   | 5        
-| A1 | Arduino Zero   | ABX00066    | 1        
-|===
+* Project Team: Aslı İzci,  Öykü Aleyna Görür
+* Board: Esp32 Wroom 32
+* Cloud Platform: Arduino IoT Cloud
+* Sensor: HCSR04 Measure Distance Sensor
+* Wireless Communication Module: RFID
+* DC Motor: Servo
+* LED Type: Common Cathode RGB
+* Software IDE: Arduino IDE
+* Programming Language: Arduino
 
 
 === Help
